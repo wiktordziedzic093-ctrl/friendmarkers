@@ -1,0 +1,14 @@
+BUDOWANIE (potrzebne: JDK 21, Gradle 9.2.1, internet)
+  w folderze projektu:  gradle build
+  gotowy mod:           build/libs/friendmarkers-1.0.0.jar  (NIE plik -sources)
+
+BEZ INSTALOWANIA GRADLE (GitHub)
+  Wrzuc cala zawartosc folderu (takze ukryty .github) do repozytorium,
+  zakladka Actions -> build -> pobierz artefakt "mod".
+
+INSTALACJA
+  Fabric Loader + Fabric API dla 1.21.11, jar do folderu mods.
+
+STEROWANIE (do zmiany w Opcje -> Sterowanie)
+  G - menu znajomych
+  H - dodaj/usun gracza, na ktorego patrzysz (z bliska)
